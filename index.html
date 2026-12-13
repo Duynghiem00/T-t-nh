@@ -128,24 +128,21 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.bounce{animation:none}.heart{animation-duration:.01s!important}}.disc{animation:none}
 </style>
 </head>
-<body>
+<body class="locked">
 <div class="hearts" id="hearts" aria-hidden="true"></div>
 
 <main class="card">
     <section id="login">
-      <div class="face bounce">🔐</div>
-      <h1>Mở khóa món quà nhỏ 🎁</h1>
-      <p class="sub">Bé nhập đúng tên đăng nhập và mật khẩu nhé</p>
-      <div class="login-field">
-        <label for="loginUser" class="login-label">Tên đăng nhập</label>
-        <input type="text" id="loginUser" class="login-input" autocomplete="off">
+      <h1>Món quà dành cho em</h1>
+      <p class="lead">Nhập mật khẩu để mở món quà Giáng sinh ♡</p>
+      <div class="lock-grid">
+        <div class="photo">🎄<img src="anh.jpg" alt="Ảnh của em" onerror="this.remove()"></div>
+        <div>
+          <div class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p id="loginMsg" role="status"></p>
+          <div class="pad" id="pad"></div>
+        </div>
       </div>
-      <div class="login-field">
-        <label for="loginPass" class="login-label">Mật khẩu</label>
-        <input type="password" id="loginPass" class="login-input" autocomplete="off">
-      </div>
-      <button id="loginBtn" class="go" style="margin-top:6px">Mở khóa 💖</button>
-      <p id="loginMsg" class="sub" style="margin:10px 0 0"></p>
     </section>
 
     <section id="ask" class="hidden">
