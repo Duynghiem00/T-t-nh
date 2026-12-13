@@ -126,6 +126,31 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .gift .gl{position:absolute;left:0;right:0;bottom:0;padding:18px 6px 8px;font-weight:800;font-size:13px;line-height:1.2;
   color:#fff;background:linear-gradient(transparent,rgba(122,35,71,.85))}
 @media (prefers-reduced-motion:reduce){.bounce{animation:none}.heart{animation-duration:.01s!important}}.disc{animation:none}
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Be+Vietnam+Pro&display=swap');
+</style>
+<style>
+body.locked{background:radial-gradient(1px 1px at 12% 28%,#fff,transparent 3px),radial-gradient(1px 1px at 85% 22%,#fff,transparent 3px),radial-gradient(1px 1px at 92% 68%,#fff,transparent 3px),radial-gradient(circle at 50% 20%,#2f4272,#1b2547 55%,#141a33)}
+body.locked::after{content:"";position:fixed;top:14%;right:-20px;width:130px;height:2px;background:linear-gradient(90deg,#fff,transparent);transform:rotate(-25deg)}
+body.locked .card{width:min(94vw,540px);margin:auto;padding:22px 16px;border-radius:26px;background:#27365f;color:#eef0fb;border:1px solid #7a85ad;outline:1px solid #46547f;outline-offset:-8px;box-shadow:0 20px 50px #0006}
+#login{font-family:'Be Vietnam Pro',sans-serif}
+#login h1{font-family:'Playfair Display',serif;color:#ffe3d2;margin:4px 0}
+.star{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:28px;color:#f5d9a0}
+.eyebrow,.made{font-size:11px;letter-spacing:2px;color:#c9cfee;margin:6px 0}
+.made{margin-top:18px}
+.lead{font-size:13px;margin:0 0 18px;color:#c9cfee}
+.lock-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:16px;align-items:center}
+.photo{position:relative;transform:rotate(-1.5deg)}
+.frame{position:relative;aspect-ratio:3/4;border:6px solid #dfa58f;border-radius:18px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:50px}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.heart-badge{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);width:32px;height:32px;line-height:30px;border-radius:50%;background:#dfa58f;border:2px solid #ffe3d2}
+.pass{position:relative;display:flex;align-items:center;justify-content:center;padding:18px;border-radius:14px;background:#1a2445;border:1px solid #6a76a3;font-size:13px}
+.dots{display:flex;gap:12px;margin:0 auto}
+.dots i{width:10px;height:10px;border-radius:50%;background:#7d87b3}
+.dots i.on{background:#ffe3d2}
+#loginMsg{font-size:12px;min-height:2.8em;margin:8px 0;color:#c9cfee}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pad button{height:48px;padding:0;border-radius:13px;font-size:20px;background:#3a4975;color:#fff;border:1px solid #66719d}
+.pad button:active{transform:scale(.93);background:#dfa58f}
 </style>
 </head>
 <body class="locked">
@@ -133,16 +158,22 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
 <main class="card">
     <section id="login">
+      <span class="star">✧</span>
+      <p class="eyebrow">❄️ A LITTLE CHRISTMAS SECRET ❄️</p>
       <h1>Món quà dành cho em</h1>
       <p class="lead">Nhập mật khẩu để mở món quà Giáng sinh ♡</p>
       <div class="lock-grid">
-        <div class="photo">🎄<img src="anh.jpg" alt="Ảnh của em" onerror="this.remove()"></div>
+        <div class="photo">
+          <div class="frame">🎄<img src="anh.jpg" alt="Ảnh của em" onerror="this.remove()"></div>
+          <span class="heart-badge">♥</span>
+        </div>
         <div>
-          <div class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <p id="loginMsg" role="status"></p>
+          <div class="pass">🔒<div class="dots" id="dots"><i></i><i></i><i></i><i></i></div></div>
+          <p id="loginMsg" role="status">Gợi ý: Đêm Giáng sinh (DDMM)</p>
           <div class="pad" id="pad"></div>
         </div>
       </div>
+      <p class="made">—— MADE WITH LOVE ——</p>
     </section>
 
     <section id="ask" class="hidden">
